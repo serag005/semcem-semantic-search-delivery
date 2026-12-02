@@ -1,0 +1,8 @@
+numpy
+pandas
+openpyxl
+xlsxwriter
+nanoe5
+# only for the optional HTTP endpoint (api.py):
+fastapi
+uvicorn

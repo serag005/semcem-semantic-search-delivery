@@ -1,0 +1,7 @@
+{
+  "model": "multilingual-e5-small (4-bit, via nanoe5)",
+  "products": 4236,
+  "dim": 384,
+  "embedding_seconds": 642.6,
+  "embeddings_mb": 6.5
+}

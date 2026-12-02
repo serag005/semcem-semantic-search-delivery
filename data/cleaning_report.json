@@ -1,0 +1,57 @@
+{
+  "source_file": "b7c9af97-Semcem.com_Products.xlsx",
+  "source_sha256": "7978cafd76684c9f5fb8cfe670ae8c811dd453daf25b1ecabee015e549c184fc",
+  "total_rows": 4491,
+  "removal_steps": [
+    {
+      "rule": "junk name: name <= 4 characters and no real description",
+      "removed": 2
+    },
+    {
+      "rule": "junk name: name is only digits/symbols",
+      "removed": 5
+    },
+    {
+      "rule": "junk name: name is 'Untitled...'",
+      "removed": 65
+    },
+    {
+      "rule": "junk name: name 1-2 characters",
+      "removed": 2
+    },
+    {
+      "rule": "duplicate: same name, vendor and description",
+      "removed": 79
+    },
+    {
+      "rule": "duplicate: same name and same description (other vendor)",
+      "removed": 1
+    },
+    {
+      "rule": "no thumbnail image link",
+      "removed": 101
+    }
+  ],
+  "removed_total": 255,
+  "valid_total": 4236,
+  "flag_counts": {
+    "missing_price": 150,
+    "suspicious_price": 1,
+    "empty_description": 8,
+    "short_description": 260,
+    "missing_category": 361,
+    "same_name_and_vendor_as_another_product": 104
+  },
+  "department_counts": {
+    "Fashion": 2512,
+    "Market": 654,
+    "Health & Beauty": 335,
+    "Home & Decor": 256,
+    "Sports & Fitness": 177,
+    "(unknown)": 157,
+    "Stationery & Office": 80,
+    "Home Appliances": 62,
+    "Automotive": 3
+  },
+  "note": "product_id = row number in the original file (first product = 1)."
+}
